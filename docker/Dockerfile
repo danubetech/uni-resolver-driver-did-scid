@@ -11,7 +11,7 @@ ADD . /opt/driver-did-scid/
 RUN cd /opt/driver-did-scid/ && mvn clean package -P war -N -DskipTests
 
 
-FROM jetty:12.0.18-jre21-eclipse-temurin
+FROM jetty:12.0-jre21-eclipse-temurin
 MAINTAINER Markus Sabadello <markus@danubetech.com>
 
 USER root
